@@ -1,31 +1,16 @@
-# Northstar Blog
+# React + Vite
 
-一个适合初学者阅读的 React + Tailwind CSS 博客样例。
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-## 本地运行
+Currently, two official plugins are available:
 
-```bash
-npm install
-npm run dev
-```
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-浏览器打开终端显示的地址，通常是 <http://localhost:5173>。
+## React Compiler
 
-## 文件从哪里开始看
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-1. `src/data/posts.js`：文章数据，最容易理解和修改。
-2. `src/components/SpotlightCard.jsx`：一个可复用的小组件。
-3. `src/App.jsx`：页面结构、分类筛选和文章弹层。
-4. `src/index.css`：Tailwind 入口、设计变量及较复杂的视觉效果。
+## Expanding the ESLint configuration
 
-基础布局使用 Tailwind utility class（例如 `flex`、`grid`、`gap-8`）；环境光、鼠标追光和多层阴影等复杂效果集中在 CSS 中。这样既能练习 Tailwind，也不会让 JSX 被很长的样式字符串淹没。
-
-## 常用命令
-
-```bash
-npm run dev      # 启动本地开发服务器
-npm run build    # 生成用于部署的 dist 目录
-npm run preview  # 在本地预览构建结果
-```
-
-`vite.config.js` 使用了 `base: "./"`，因此构建结果可以放在 GitHub Pages 的仓库子路径中。
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
